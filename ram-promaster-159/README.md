@@ -94,7 +94,7 @@ An **Espar heater** provides reliable heat in any conditions. It draws from the 
 
 ![Exterior](./Exterior/main.jpg)
 
-The exterior features an **Arctic Tern window** and a roof-mounted 500W solar array. Two **Maxxair roof fans** provide ventilation and airflow. A side sliding door insect screen keeps bugs out with the door open, and the 7-piece All Season Guard Pro window cover kit and roof vent cover provide privacy and insulation year-round.
+The exterior features an **Arctic Tern window** and a roof-mounted 400W solar array. Two **Maxxair roof fans** provide ventilation and airflow. A side sliding door insect screen keeps bugs out with the door open, and the 7-piece All Season Guard Pro window cover kit and roof vent cover provide privacy and insulation year-round.
 
 ---
 
